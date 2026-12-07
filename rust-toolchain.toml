@@ -1,0 +1,7 @@
+# Toolchain fixado para reprodutibilidade (P01).
+# Versão escolhida: 1.93.0, a mesma já instalada no host durante o inventário da P00.
+[toolchain]
+channel = "1.93.0"
+components = ["rustfmt", "clippy", "rust-src"]
+targets = ["x86_64-unknown-none"]
+profile = "minimal"

@@ -1,0 +1,9 @@
+/target/
+/.claude/skills/
+.env
+*.key
+*.pem
+*.qcow2
+*.img
+*.iso
+*.log

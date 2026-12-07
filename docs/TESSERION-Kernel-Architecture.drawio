@@ -1,0 +1,271 @@
+<mxfile host="Electron" agent="TESSERACODE-LABS / LOGOS-OS" pages="3">
+  <diagram id="page1" name="01 - Visão geral">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1650" pageHeight="1180" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#080B16;strokeColor=#080B16;strokeWidth=0;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1650" height="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="LOGOS-OS  |  TESSERION Kernel" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#080B16;strokeColor=#080B16;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=26;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=8;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="25" width="1570" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="ARQUITETURA CONCEITUAL  •  Microkernel modular em Rust  •  x86_64 / UEFI / QEMU  •  NÃO IMPLEMENTADA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#080B16;strokeColor=#080B16;strokeWidth=1.5;fontColor=#BEC8E8;fontSize=13;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="76" width="1570" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="ESPAÇO DE USUÁRIO  •  Ring 3 / processos isolados" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10172A;strokeColor=#A32BFF;strokeWidth=2;fontColor=#F4F6FF;fontSize=17;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacing=8;verticalAlign=top;spacingTop=11;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="50" y="135" width="1550" height="350" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="INIT / Supervisor&#xa;Bootstrap de serviços" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#A32BFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="105" y="202" width="250" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="Gerenciador de dispositivos&#xa;Drivers em userspace (meta)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#A32BFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="390" y="202" width="310" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="VFS + armazenamento&#xa;Serviços de arquivos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#A32BFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="735" y="202" width="315" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="Rede + serviços de sistema&#xa;Etapa posterior" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#A32BFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1085" y="202" width="425" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="LOGOS Intelligence&#xa;Broker de IA OPCIONAL / desligado por padrão&#xa;Provedores local ou externo via adaptadores" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#E83DFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="105" y="335" width="535" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="Display / compositor / entrada&#xa;Framebuffer inicial → futura portabilidade KDE Plasma" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#A32BFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="685" y="335" width="825" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="LIMITE DE PRIVILÉGIO  •  Chamadas de sistema / IPC / capacidades explícitas" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10172A;strokeColor=#426C9E;strokeWidth=2;fontColor=#F4F6FF;fontSize=17;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacing=8;verticalAlign=top;spacingTop=11;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="50" y="510" width="1550" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="ABI de syscalls + validação de argumentos e ponteiros" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#00A9FF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=14;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="160" y="527" width="605" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="IPC versionado + capabilities / direitos de acesso" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#00A9FF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=14;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="820" y="527" width="635" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="TESSERION KERNEL  •  Ring 0 / código privilegiado em Rust no_std" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10172A;strokeColor=#00A9FF;strokeWidth=2;fontColor=#F4F6FF;fontSize=17;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacing=8;verticalAlign=top;spacingTop=11;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="50" y="615" width="1550" height="315" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="Arquitetura x86_64&#xa;GDT / IDT / traps / IRQ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#00A9FF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="105" y="685" width="280" height="83" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="Gerência de memória&#xa;Páginas / mapeamentos / heap" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#00A9FF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="420" y="685" width="350" height="83" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="Escalonador&#xa;Threads / context switch / timer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#00A9FF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="805" y="685" width="335" height="83" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="Objetos + capacidades&#xa;Handles / permissões / revogação" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#00A9FF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1175" y="685" width="335" height="83" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="Console serial inicial&#xa;UART COM1 / logs de boot&#xa;Etapa P02" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#E83DFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="105" y="799" width="380" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="Transporte IPC mínimo&#xa;Mensagens validadas / buffers limitados" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#00A9FF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="530" y="799" width="445" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="22" value="Abstrações de plataforma&#xa;Timer / APIC / MMU / HAL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#00A9FF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="799" width="490" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="BOOT E HARDWARE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10172A;strokeColor=#7B57CE;strokeWidth=2;fontColor=#F4F6FF;fontSize=17;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacing=8;verticalAlign=top;spacingTop=11;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="50" y="960" width="1550" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="24" value="Firmware UEFI + bootloader selecionado&#xa;Carrega kernel e entrega mapa de memória" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#A32BFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="105" y="1015" width="630" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="25" value="QEMU x86_64  •  CPU  •  RAM  •  UART serial&#xa;Dispositivos VirtIO (em etapas posteriores)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#A32BFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="785" y="1015" width="725" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="26" value="syscalls" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6D9FFF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=0.5;exitY=1;entryX=0.15;entryY=0;dashed=1;dashPattern=6 5;" edge="1" parent="1" source="6" target="13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="27" value="permissões" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E83DFF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=0.9;exitY=1;entryX=0.2;entryY=0;dashed=1;dashPattern=6 5;" edge="1" parent="1" source="10" target="14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="28" value="IPC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#A32BFF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=0.5;exitY=1;entryX=0.8;entryY=0;dashed=1;dashPattern=6 5;" edge="1" parent="1" source="11" target="14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="29" value="trap" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#00A9FF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=0.28;exitY=1;entryX=0.55;entryY=0;" edge="1" parent="1" source="13" target="16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="30" value="capabilities" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#00A9FF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=0.65;exitY=1;entryX=0.55;entryY=0;" edge="1" parent="1" source="14" target="19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="31" value="entry" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#A32BFF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=0.3;exitY=0;entryX=0.45;entryY=1;dashed=1;dashPattern=6 5;" edge="1" parent="1" source="24" target="20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="32" value="hardware" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#A32BFF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=0.6;exitY=0;entryX=0.6;entryY=1;dashed=1;dashPattern=6 5;" edge="1" parent="1" source="25" target="22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page2" name="02 - Núcleo e fronteiras">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1190" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#080B16;strokeColor=#080B16;strokeWidth=0;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1700" height="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="TESSERION  |  Componentes internos do microkernel" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#080B16;strokeColor=#080B16;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=26;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=8;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="25" width="1620" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Os nomes representam responsabilidades propostas, NÃO módulos Rust já implementados." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#080B16;strokeColor=#080B16;strokeWidth=1.5;fontColor=#BEC8E8;fontSize=13;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="76" width="1620" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="ENTRADA E CONTROLE DA CPU" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10172A;strokeColor=#00A9FF;strokeWidth=2;fontColor=#F4F6FF;fontSize=17;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacing=8;verticalAlign=top;spacingTop=11;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="50" y="137" width="1600" height="205" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="Boot context / entry&#xa;UEFI handoff, validação do mapa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#00A9FF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="88" y="206" width="340" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="arch::x86_64&#xa;GDT, IDT, exceções, APIC/timer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#00A9FF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="467" y="206" width="340" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="trap / syscall boundary&#xa;Entrada e retorno com validação" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#00A9FF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="847" y="206" width="340" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="serial / logging&#xa;COM1, panic, tracing inicial" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#E83DFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1228" y="206" width="340" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="EXECUÇÃO E PROTEÇÃO" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10172A;strokeColor=#00A9FF;strokeWidth=2;fontColor=#F4F6FF;fontSize=17;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacing=8;verticalAlign=top;spacingTop=11;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="50" y="380" width="1600" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="memory&#xa;Frames físicos, paging, espaços de endereço&#xa;Sem mapa usuário → kernel gravável" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#00A9FF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="85" y="460" width="365" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="scheduler&#xa;Threads, filas de prontidão&#xa;Preempção e troca de contexto" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#00A9FF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="475" y="460" width="365" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="objects / capabilities&#xa;Handles, direitos, ownership&#xa;Revogação controlada" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#00A9FF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="865" y="460" width="365" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="ipc&#xa;Envio/recepção, timeouts&#xa;Mensagens e buffers limitados" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#00A9FF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1255" y="460" width="315" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="INTERFACES / ABI EXPOSTAS A USERSPACE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10172A;strokeColor=#A32BFF;strokeWidth=2;fontColor=#F4F6FF;fontSize=17;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacing=8;verticalAlign=top;spacingTop=11;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="50" y="670" width="1600" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="syscalls&#xa;ABI mínima e versionada&#xa;Cópia segura de buffers" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#A32BFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="135" y="737" width="430" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="process / loader&#xa;Isolamento de endereços&#xa;ELF e processos: fases P04–P05" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#A32BFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="633" y="737" width="430" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="object handles&#xa;Verificação de direitos antes de IPC / objetos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#A32BFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="737" width="430" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="FORA DO KERNEL  •  serviços em Ring 3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10172A;strokeColor=#E83DFF;strokeWidth=2;fontColor=#F4F6FF;fontSize=17;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacing=8;verticalAlign=top;spacingTop=11;spacingLeft=15;" vertex="1" parent="1">
+          <mxGeometry x="50" y="944" width="1600" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="Init  ·  Drivers  ·  VFS  ·  Networking  ·  Graphics  ·  LOGOS AI broker (opt-in)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#E83DFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="165" y="1006" width="1370" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="INVARIANTES: menor superfície privilegiada  |  validar ponteiros e handles  |  separar Ring 0 / Ring 3  |  recuperar falhas isoladas" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#080B16;strokeColor=#080B16;strokeWidth=1.5;fontColor=#BEC8E8;fontSize=13;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1115" width="1580" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="22" value="" style="edgeStyle=elbowEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#00A9FF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="6" target="7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="" style="edgeStyle=elbowEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#00A9FF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="7" target="8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="24" value="" style="edgeStyle=elbowEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E83DFF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="8" target="9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="25" value="agenda" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#00A9FF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=0.1;exitY=1;entryX=0.5;entryY=0;dashed=1;dashPattern=6 5;" edge="1" parent="1" source="8" target="12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="26" value="memória" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#00A9FF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=0.3;exitY=1;entryX=0.7;entryY=0;dashed=1;dashPattern=6 5;" edge="1" parent="1" source="8" target="11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="27" value="autorização" style="edgeStyle=elbowEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#00A9FF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="13" target="14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="28" value="endereços" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#A32BFF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=0.8;exitY=1;entryX=0.25;entryY=0;dashed=1;dashPattern=6 5;" edge="1" parent="1" source="11" target="17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="29" value="direitos" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#A32BFF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=0.75;exitY=1;entryX=0.35;entryY=0;dashed=1;dashPattern=6 5;" edge="1" parent="1" source="13" target="18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="30" value="IPC ABI" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#A32BFF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=0.4;exitY=1;entryX=0.8;entryY=0;dashed=1;dashPattern=6 5;" edge="1" parent="1" source="14" target="16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page3" name="03 - Primeiro boot e console serial">
+    <mxGraphModel dx="2851" dy="1011" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="970" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#080B16;strokeColor=#080B16;strokeWidth=0;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" value="" vertex="1">
+          <mxGeometry height="970" width="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#080B16;strokeColor=#080B16;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=26;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=8;align=left;" value="P02  |  Primeiro boot serial do LOGOS-OS" vertex="1">
+          <mxGeometry height="48" width="1520" x="40" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#080B16;strokeColor=#080B16;strokeWidth=1.5;fontColor=#BEC8E8;fontSize=13;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;align=left;" value="O caminho mínimo até imprimir o primeiro log; fases posteriores serão habilitadas somente com autorização." vertex="1">
+          <mxGeometry height="34" width="1520" x="40" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10172A;strokeColor=#00A9FF;strokeWidth=2;fontColor=#F4F6FF;fontSize=17;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacing=8;verticalAlign=top;spacingTop=11;spacingLeft=15;" value="PIPELINE DE INICIALIZAÇÃO  •  alvo QEMU / UEFI" vertex="1">
+          <mxGeometry height="340" width="1480" x="60" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#A32BFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=8;" value="QEMU x86_64&#xa;VM / UART emulada" vertex="1">
+          <mxGeometry height="115" width="235" x="105" y="239" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#A32BFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" value="OVMF / UEFI&#xa;Firmware" vertex="1">
+          <mxGeometry height="115" width="235" x="386" y="239" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#A32BFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" value="Bootloader selecionado&#xa;(protocolo a decidir)" vertex="1">
+          <mxGeometry height="115" width="240" x="667" y="239" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#00A9FF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" value="Tesserion entry&#xa;Rust no_std + validações" vertex="1">
+          <mxGeometry height="115" width="245" x="953" y="239" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#E83DFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=8;" value="serial::init()&#xa;UART 16550 / COM1" vertex="1">
+          <mxGeometry height="115" width="235" x="1245" y="239" as="geometry" />
+        </mxCell>
+        <mxCell id="11" edge="1" parent="1" source="6" style="edgeStyle=elbowEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#A32BFF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" edge="1" parent="1" source="7" style="edgeStyle=elbowEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#A32BFF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="13" edge="1" parent="1" source="8" style="edgeStyle=elbowEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#A32BFF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="14" edge="1" parent="1" source="9" style="edgeStyle=elbowEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#00A9FF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10172A;strokeColor=#E83DFF;strokeWidth=2;fontColor=#F4F6FF;fontSize=17;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacing=8;verticalAlign=top;spacingTop=11;spacingLeft=15;" value="RESULTADO OBSERVÁVEL E EVIDÊNCIAS" vertex="1">
+          <mxGeometry height="235" width="1480" x="60" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#E83DFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=19;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=8;" value="LOGOS-OS / TESSERION Kernel&#xa;Boot status: OK&#xa;Console serial funcional" vertex="1">
+          <mxGeometry height="105" width="615" x="130" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171C34;strokeColor=#00A9FF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=16;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" value="Evidências de validação&#xa;Log serial real + comando QEMU&#xa;Build reproduzível + hash de artefato" vertex="1">
+          <mxGeometry height="105" width="585" x="850" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="18" edge="1" parent="1" source="10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E83DFF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=0.5;exitY=1;entryX=0.75;entryY=0;dashed=1;dashPattern=6 5;" target="16" value="UART → serial">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1362.5" y="490" />
+              <mxPoint x="591.3" y="490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="19" edge="1" parent="1" source="16" style="edgeStyle=elbowEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#00A9FF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#F4F6FF;fontSize=12;labelBackgroundColor=#080B16;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="17" value="capturar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#171A31;strokeColor=#424C78;strokeWidth=1.5;fontColor=#BEC8E8;fontSize=16;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=8;" value="ESCOPO P02: inicialização + serial. Ainda não são necessários scheduler, processos, drivers userspace, IA ou KDE Plasma." vertex="1">
+          <mxGeometry height="56" width="1470" x="65" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#151122;strokeColor=#A32BFF;strokeWidth=1.5;fontColor=#F4F6FF;fontSize=15;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=8;" value="GATE DE GOVERNANÇA: ao validar P02, registrar evidências em PROJECT-STATUS.md e PEDIR AUTORIZAÇÃO antes de iniciar P03." vertex="1">
+          <mxGeometry height="56" width="1470" x="65" y="858" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
