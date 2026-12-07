@@ -22,21 +22,15 @@
 - **Imagem `Tesseracode Labs Neon Data Wave.png`:** mantida na raiz (referenciada pelos banners). A cópia em `docs/` foi removida por ser idêntica.
 - **Zip `logos-os-claude-roadmap.zip`:** apagado pelo usuário. Não procurar mais.
 
-## 3. Estado do Git — BLOQUEADO (precisa de decisão do usuário)
+## 3. Estado do Git — DESBLOQUEADO (push feito em 2026-12-06)
 
-- Repositório local em `logos-os-starter/`, branch `main`. Remoto `origin` → `https://github.com/BlackCode777/logos-os.git`.
-- Existe **1 commit local** (`first commit`, `aedfa0a`), que contém somente `README.md`.
-- **Push rejeitado** pelo GitHub com `GH007`: o commit expõe um e-mail privado no autor/committer. Nada foi enviado ao remoto.
-- **Trabalho da P00 e P01 não está commitado.** O e-mail global do Git (`git config --global user.email`) é o privado; um commit novo o exporia de novo.
+- Repositório local em `logos-os-starter/`, branch `main`, remoto `origin` → `https://github.com/BlackCode777/logos-os.git`.
+- **Remoto `origin/main` = `2eaeee3`** (commit `feat(p01): workspace Rust no_std e verificação local`), sobre o commit inicial `610bdfd` (`first commit`, só `README.md`).
+- **Solução aplicada (opção B):** e-mail `noreply` do GitHub configurado **somente no repositório local** (`git config --local user.email`), com o ID numérico da conta. O autor do commit inicial foi reescrito antes do push (ainda não publicado). O e-mail global pessoal foi mantido fora dos commits.
+- **Não commitado de propósito:** `docs/.$TESSERION-Kernel-Architecture.drawio.bkp` (backup automático do editor).
+- **Exceção ao `.gitignore`:** `docs/evidence/P01-check.log` foi adicionado com `git add -f`, pois a regra `*.log` o excluiria.
 
-**Opções para destravar (escolher uma):**
-- **A.** Em `https://github.com/settings/emails`, desmarcar "Block command line pushes that expose my email". Depois, `git push -u origin main`.
-- **B.** Usar o endereço `noreply` do GitHub: `git config --local user.email "<ID>+<usuario>@users.noreply.github.com"`, reescrever o autor do commit local (`git commit --amend --reset-author`, ainda não publicado) e fazer o push. Não colocar e-mail pessoal em documentos ou requisições externas.
-
-**Depois de destravar, na ordem:**
-1. `git fetch origin` e `git log origin/main`. Se o remoto já tiver commits, integrar antes de empurrar (não sobrescrever sem perguntar).
-2. Commitar o trabalho P00/P01 com mensagem convencional, por exemplo `feat(p01): workspace Rust no_std e verificação local`, terminando com `Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>`.
-3. `git push -u origin main`.
+**Próximo commit (regra):** usar sempre o e-mail `noreply` do repositório local. Não alterar o `user.email` local para o e-mail pessoal.
 
 ## 4. QEMU — instalado, mas NÃO executa ainda
 

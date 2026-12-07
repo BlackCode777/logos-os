@@ -16,7 +16,7 @@
 | Último teste comprovado | `scripts/check.ps1`: fmt, clippy, 2 testes do core (passed) e build bare-metal, EXIT=0 (ver `docs/evidence/P01.md`). Boot não testado. |
 | Último artefato compilado | `target/x86_64-unknown-none/debug/tesserion`, SHA-256 `9324522c…` |
 | Evidências | `docs/evidence/P00.md`, `docs/evidence/P01.md`, `docs/evidence/P01-check.log` |
-| Git | Repositório local criado, 1 commit (`first commit`, só README). Push para `origin` bloqueado (GH007: e-mail privado). P00/P01 sem commit. Ver `docs/HANDOFF.md`, seção 3. |
+| Git | Publicado em `origin/main` (commit `2eaeee3`, P00/P01). Usa e-mail `noreply` no repositório local (GH007 resolvido). Ver `docs/HANDOFF.md`, seção 3. |
 | QEMU | Instalado (`choco install qemu --version 2026.12.5`, em `C:\Program Files\qemu`), mas não executa: faltam `libcrypto-3-x64.dll` e `libssl-3-x64.dll` (0xC0000135). Correção proposta: `choco install openssl` (aguarda aprovação). Ver `docs/HANDOFF.md`, seção 4. |
 | Continuidade | Ponto de parada e próximos passos: `docs/HANDOFF.md` |
 
